@@ -13,6 +13,10 @@ return [
             'titulo'  => 'Mantenimiento',
             'detalle' => 'Sáb 27 set · 22:00–02:00 · Portal de clientes',
         ],
+        'opciones_popup' => [
+            'activo' => 0,
+            'titulo' => 'Aviso importante',
+        ],
         'opciones_pie' => [
             'telefono' => '(01) 500-0450',
             'correo'   => 'servicioclientes@copam.com.pe',

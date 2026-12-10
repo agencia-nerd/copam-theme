@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./accordion.css";
+@import "./modal.css";
 
 /* `js:` aplica solo cuando el script del <head> marcó la página con la clase `js`
    (hay JavaScript y no se pidió reducir el movimiento). Sin ella todo se ve estático. */
@@ -332,6 +333,15 @@
     }
     .texto-comunicado a:hover { color: var(--color-brand); }
     .texto-comunicado img { max-width: 100%; height: auto; margin-inline: auto; }
+}
+
+/* Base de los modales del sitio (wp-modal): fondo blanco, texto y velo en los tonos del tema. Sin layer: gana a los
+   valores por defecto del motor (src/css/modal.css). Un modal nuevo los hereda; no se repiten por vista. */
+:root {
+    --modal-backdrop: rgb(7 22 28 / .72);
+    --modal-bg: #fff;
+    --modal-color: var(--color-ink);
+    --modal-padding: clamp(22px, 2vw, 32px);
 }
 
 /* Insignia de reCAPTCHA (la inserta Google, inc/recaptcha.php): queda detrás de las secciones de la página,

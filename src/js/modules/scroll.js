@@ -4,7 +4,8 @@ import { alListo } from './util.js';
 //  - rueda del mouse con inercia (scroll suave), salvo en pantallas táctiles o con "reducir movimiento";
 //  - enlaces a anclas de la misma página: bajan con animación, dejan espacio para el header y marcan el destino;
 //  - al cargar con #ancla en la URL, baja a ella.
-// Los paneles con scroll propio (menú móvil, resultados del buscador) llevan data-native-scroll.
+// Los paneles con scroll propio (menú móvil, resultados del buscador) llevan data-native-scroll; los modales
+// (<dialog> abierto) también usan el scroll nativo.
 
 const SUAVIDAD = 0.085;
 const EASE = (t) => 1 - Math.pow(1 - t, 3);
@@ -48,7 +49,8 @@ function iniciarSuave() {
         'wheel',
         (e) => {
             if (e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
-            if (e.target.closest?.('[data-native-scroll], textarea')) return;
+            // Con un modal abierto la rueda es nativa: desplaza su contenido y la página queda bloqueada (modal.css).
+            if (e.target.closest?.('[data-native-scroll], textarea, dialog[open]')) return;
             e.preventDefault();
             let d = e.deltaY;
             if (e.deltaMode === 1) d *= 16;

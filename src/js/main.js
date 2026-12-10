@@ -76,3 +76,7 @@ if (document.querySelector('form[data-reporte]')) {
 if (document.querySelector('form[data-reclamos]')) {
     import('./modules/reclamos.js').then(({ iniciarReclamos }) => iniciarReclamos()).catch(console.error);
 }
+
+if (document.querySelector('dialog[data-modal]')) {
+    import('./modules/modal.js').then(({ initModals }) => initModals()).catch(console.error);
+}

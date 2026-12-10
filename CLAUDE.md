@@ -91,3 +91,12 @@ Stack: WordPress (Local WP) + Vite + Tailwind + pnpm.
 - Si cambia un grupo de ACF, vuelve a correr `init.mjs` (conserva los textos) y regenera el manual.
 - Regenerar: `build.mjs --formato horizontal --html-only` y luego `node specs/manual/ajustar.mjs --playwright-from <shim>` (agrega Envíos, quita Menús y logo, junta secciones cortas, web debajo e imprime el PDF). `recapturar.mjs` repite la captura web del índice lateral.
 <!-- wp-manual:end -->
+
+<!-- wp-modal:start -->
+## Modales (wp-modal 1.0.3)
+- Cada modal es una vista en `template-parts/modals/<id>.php` que se muestra con `get_template_part('template-parts/modals/<id>')`. Ábrelo con `copam_theme_modal_start($id, [...])` y ciérralo con `copam_theme_modal_end()`; el contenido entre las dos llamadas es libre.
+- El diseño sale de Figma: `width` exacto, `mobile` según el frame móvil y las clases por parte (`class`, `header_class`, `title_class`, `close_class`, `body_class`). Lo que se repite en varios modales va una vez como variable `--modal-*` en el CSS del proyecto.
+- Pon siempre `title` (es el nombre accesible; `title_hidden => true` si no debe verse). Abre con `<button>` o `<a href>` que lleve `<?php copam_theme_modal_trigger_attrs($id); ?>`. Nunca agregues `open` al `<dialog>`.
+- No edites el motor (`inc/modals.php`, `src/js/modules/modal.js`, `src/css/modal.css`): se actualiza desde la skill wp-modal.
+- No abras un modal al cargar la página salvo que el proyecto lo pida (opción `auto`). Un form dentro de un modal usa wp-form o el que el proyecto haya elegido.
+<!-- wp-modal:end -->
