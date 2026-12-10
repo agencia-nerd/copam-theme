@@ -101,6 +101,87 @@
             ]
         },
         {
+            "key": "field_fa7416747e199",
+            "label": "Popup",
+            "name": "opciones_popup",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_15619738d5dbc",
+                    "label": "Activo",
+                    "name": "activo",
+                    "aria-label": "",
+                    "type": "true_false",
+                    "instructions": "Activa o desactiva la ventana emergente en todo el sitio. Cada visitante la ve una vez por sesión",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "message": "",
+                    "default_value": 0,
+                    "allow_in_bindings": 0,
+                    "ui_on_text": "",
+                    "ui_off_text": "",
+                    "ui": 1
+                },
+                {
+                    "key": "field_8c63a5a2482ec",
+                    "label": "Título",
+                    "name": "titulo",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Título que se ve arriba de la ventana. Si lo dejas vacío no se muestra (útil cuando el contenido es solo una imagen que ya lleva el texto). Recomendado: ~40 caracteres",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_e64ccf4a59d4b",
+                    "label": "Contenido",
+                    "name": "contenido",
+                    "aria-label": "",
+                    "type": "wysiwyg",
+                    "instructions": "Texto, imagen o ambos. Para una imagen usa «Añadir objeto» y escribe su texto alternativo. Necesario para que se muestre. Recomendado: imagen de hasta 1200 px de ancho",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "allow_in_bindings": 0,
+                    "tabs": "all",
+                    "toolbar": "full",
+                    "media_upload": 1,
+                    "delay": 0
+                }
+            ]
+        },
+        {
             "key": "field_741107b50347a",
             "label": "Pie",
             "name": "opciones_pie",
@@ -551,5 +632,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1794419362
+    "modified": 1796936304
 }

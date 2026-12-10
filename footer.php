@@ -76,6 +76,7 @@ $logo  = get_theme_mod('custom_logo');
     </footer>
 
     <?php get_template_part('template-parts/components/aviso-superior', null, ['parte' => 'flotante']); ?>
+    <?php get_template_part('template-parts/modals/popup'); ?>
     <?php wp_footer(); ?>
 </body>
 
